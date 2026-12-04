@@ -16,6 +16,12 @@ Nếu Coach thu trong repo, sao chép mẫu vào `submission/exit_ticket_retro.m
 2. Ca khó nhất với tôi là **EC2 (R-TRK-4), `clip_086` f0**: biển cấm tròn ban đêm chỉ khoảng 12×12 px, sát ngưỡng 10×10 px, nên ở v0 tôi bỏ sót cả track (F1 0,00). Ở v1 tôi gán track f0–f27, khung 11×11 px ở f0, bật occluded ở đoạn bị che từ f18.
 3. *(Chờ `qc2_sheet.csv` và `gold_report.md`.)* Phần QC của tôi: 21 nhãn trên `clip_052` và `clip_084` của C, 1 lỗi chính (QC1-09, sai group biển BRT ở `clip_084` #1).
 
+### Thanh Tan (D) 
+
+1. Chỉ số thay đổi rõ nhất là α lane.color: v0 0,162 (CI 95% [0,023; 0,261]) → v1 độc lập 0,254 (CI 95% [0,148; 0,337]), vẫn < 0,667. Nguyên nhân: L1 của dung để nguyên đủ 4 giá trị mặc định ở 28/28 frame. Sau khi dung sửa L1 sang yellow theo R-LANE-1, α đạt 1,000.
+2. Ca khó nhất là EC7 → CR-04 (R-LANE-2), clip_086 R1 f18–f27: ba người kết thúc vạch đứt ở ba frame khác nhau (f18 / f27 / f27). Tôi phải đo theo ngưỡng 50 px để phân biệt khoảng hở (f7–f11, 5 frame) với đoạn bị xe máy che (f22–f27, 6 frame), rồi chốt ngưỡng 10 frame.
+3. … <!-- Release / Hold / Rework + cỡ mẫu và số liệu QC: điền sau khi có gold_report.md -->
+
 ## Retro nhóm (3 điểm)
 
 Nhóm trưởng tổng hợp một lần.
