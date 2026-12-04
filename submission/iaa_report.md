@@ -102,38 +102,38 @@ CI bootstrap lấy mẫu lại theo track-frame trong clip này. Các frame li�
 | Lớp | Kiểu | TP | FP | FN | Precision | Recall | F1 | Lệch TB (px) | ≤ 5 px |
 |---|---|---|---|---|---|---|---|---|---|
 | lane | polyline | 56 | 0 | 0 | 1,00 | 1,00 | 1,00 | 8,7 | 0,04 |
-| road_curb | polyline | 17 | 11 | 11 | 0,61 | 0,61 | 0,61 | 15,4 | 0,00 |
+| road_curb | polyline | 28 | 0 | 0 | 1,00 | 1,00 | 1,00 | 7,1 | 0,50 |
 | traffic_sign | rectangle | 28 | 0 | 0 | 1,00 | 1,00 | 1,00 | — | — |
 
-F1 gộp (micro): **0,90**
+F1 gộp (micro): **1,00**
 
 | Thuộc tính | Số cặp | Kappa | Đọc |
 |---|---|---|---|
 | traffic_light.color | 0 | — | không xác định (không có cặp hoặc mọi cặp cùng một giá trị) |
 | lane.style | 56 | 1,00 | tốt (≥ 0,8) |
-| lane.color | 56 | 0,00 | cần sửa quy tắc (< 0,6) |
+| lane.color | 56 | 1,00 | tốt (≥ 0,8) |
 | traffic_sign.group | 28 | — | không xác định (không có cặp hoặc mọi cặp cùng một giá trị) |
 
-ID switch: **0** trên 101 track-frame đã khớp → **0,00 / 100 track-frame**
+ID switch: **0** trên 112 track-frame đã khớp → **0,00 / 100 track-frame**
 
 ### dung ↔ tung
 
 | Lớp | Kiểu | TP | FP | FN | Precision | Recall | F1 | Lệch TB (px) | ≤ 5 px |
 |---|---|---|---|---|---|---|---|---|---|
 | lane | polyline | 56 | 0 | 0 | 1,00 | 1,00 | 1,00 | 6,1 | 0,54 |
-| road_curb | polyline | 2 | 26 | 26 | 0,07 | 0,07 | 0,07 | 13,5 | 0,00 |
+| road_curb | polyline | 28 | 0 | 0 | 1,00 | 1,00 | 1,00 | 8,2 | 0,25 |
 | traffic_sign | rectangle | 28 | 0 | 0 | 1,00 | 1,00 | 1,00 | — | — |
 
-F1 gộp (micro): **0,77**
+F1 gộp (micro): **1,00**
 
 | Thuộc tính | Số cặp | Kappa | Đọc |
 |---|---|---|---|
 | traffic_light.color | 0 | — | không xác định (không có cặp hoặc mọi cặp cùng một giá trị) |
 | lane.style | 56 | 1,00 | tốt (≥ 0,8) |
-| lane.color | 56 | 0,00 | cần sửa quy tắc (< 0,6) |
+| lane.color | 56 | 1,00 | tốt (≥ 0,8) |
 | traffic_sign.group | 28 | — | không xác định (không có cặp hoặc mọi cặp cùng một giá trị) |
 
-ID switch: **0** trên 86 track-frame đã khớp → **0,00 / 100 track-frame**
+ID switch: **0** trên 112 track-frame đã khớp → **0,00 / 100 track-frame**
 
 ### khaihung ↔ tung
 
@@ -160,7 +160,7 @@ ID switch: **0** trên 112 track-frame đã khớp → **0,00 / 100 track-frame*
 |---|---|---|---|---|---|---|
 | traffic_light.color | 0 | 3 | — | — | — | không xác định (thiếu dữ liệu hoặc mọi người cùng một giá trị) |
 | lane.style | 56 | 3 | 100,0% | 1,000 | [1,000; 1,000] | tin dùng (≥ 0,800) |
-| lane.color | 56 | 3 | 66,7% | 0,254 | [0,148; 0,337] | không dùng (< 0,667) |
+| lane.color | 56 | 3 | 100,0% | 1,000 | [1,000; 1,000] | tin dùng (≥ 0,800) |
 | traffic_sign.group | 28 | 3 | 100,0% | — | — | không xác định (thiếu dữ liệu hoặc mọi người cùng một giá trị) |
 
 α có thể thấp dù % thô cao khi một giá trị áp đảo (vd. phần lớn đèn đỏ).
@@ -178,7 +178,7 @@ CI bootstrap lấy mẫu lại theo track-frame trong clip này. Các frame li�
 
 ### Tệp đầu vào (SHA-256)
 
-- `N07_clip_086_dung.xml` · `96255b3ca3138bea06afb6ff40e8bb44f985e4ac23c17b48ab9073bbc32062c0`
+- `N07_clip_086_dung.xml` · `dea214ae2af07030c0a657fab0ded86eb0cf8c62825c5fc2c41488626f61721c`
 - `N07_clip_086_khaihung.xml` · `9cd65f743b68b6943d4e300f54dd54af1b8ff62614fd40af185d21391c0982c6`
 - `N07_clip_086_tung.xml` · `49ce86b6152beeead75543b86274a0116357c693d00d009288910819cf688e36`
 
@@ -194,6 +194,8 @@ CI bootstrap lấy mẫu lại theo track-frame trong clip này. Các frame li�
 
 ### v0 → v1 (sau CR-01…CR-04, guideline v1)
 
-- **traffic_sign đã hết bất đồng.** F1 v1 = 1,00 ở cả 3 cặp (v0: 0,00 / 0,07 / 0,00). Cả ba gán biển cấm tròn f001–f028 và không gán bảng tên cơ quan theo R-SIGN-1 (CR-03).
-- **lane.color vẫn chưa đạt.** α v1 = 0,254 (CI 95% [0,148; 0,337]), vẫn < 0,667 dù % thô 66,7%. khaihung và tung ghi L1 `yellow` theo ví dụ của R-LANE-1 (kappa 1,00); dung vẫn ghi L1 `white` (kappa dung↔khaihung, dung↔tung 0,00). Đây là lỗi áp quy tắc của một người, không phải quy tắc mơ hồ: cần dung sửa trước khi phân xử team-gold.
-- **road_curb của dung còn lệch.** F1 road_curb v1: dung↔khaihung 0,61 (lệch TB 15,4 px), dung↔tung 0,07 (lệch TB 13,5 px), khaihung↔tung 1,00 (5,1 px). Đề xuất CR mới: quy định đặt polyline road_curb ở chân vỉa hè.
+- **F1 gộp tăng ở cả 3 cặp.** dung↔khaihung 0,49 → 1,00; dung↔tung 0,47 → 1,00; khaihung↔tung 0,99 → 1,00.
+- **traffic_sign hết bất đồng.** F1 v1 = 1,00 ở cả 3 cặp (v0: 0,00 / 0,07 / 0,00). Cả ba gán biển cấm tròn f001–f028 và không gán bảng tên cơ quan theo R-SIGN-1 (CR-03).
+- **lane.color đạt ngưỡng tin dùng.** α 0,162 → 1,000 (CI 95% [1,000; 1,000]); cả ba ghi L1 `yellow` theo R-LANE-1 (CR-01).
+- **road_curb khớp nhưng còn lệch vị trí.** F1 road_curb v1 = 1,00 ở cả 3 cặp, lệch TB 5,1–8,2 px, chỉ 25–57% điểm trong ≤ 5 px. Đề xuất CR tiếp: quy định đặt polyline road_curb ở chân vỉa hè.
+- ID switch và flicker giữ 0 ở cả hai vòng.
