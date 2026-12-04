@@ -85,7 +85,7 @@ CI bootstrap lấy mẫu lại theo track-frame trong clip này. Các frame li�
 
 ## Phân tích bất đồng
 
-<!-- NHÁP vòng v0 (trợ lý soạn từ số liệu ở trên và ảnh frame); C xem lại, sửa câu chữ, bổ sung v0 → v1 sau khi có XML v1. -->
+<!-- NHÁP vòng v0 (trợ lý soạn từ số liệu ở trên và ảnh frame); C xem lại, sửa câu chữ. -->
 
 1. **traffic_sign bị bỏ sót, `clip_086` f001–f026.** Biển cấm tròn (~12 × 12 px tại f001, đạt ngưỡng ≥ 10 × 10 px của R-TRK-4) và biển chỉ dẫn bên phải đều thấy từ f001. dung gán cả hai suốt 28 frame, khaihung không gán, tung chỉ gán biển cấm ở f027–f028. F1 traffic_sign: dung↔khaihung 0,00 (56 FN), dung↔tung 0,07 (2 TP, 54 FN). Nguyên nhân: R-TRK-4 chưa nói rõ cách đo kích thước biển nhỏ ban đêm. Đề xuất CR: thêm ví dụ f001 vào R-TRK-4.
 2. **lane.color, `clip_086` f001–f028.** α = 0,162 (CI 95% [0,023; 0,261]) dù % thô 64,0%; kappa dung↔tung và khaihung↔tung đều 0,00. dung ghi một vạch `yellow`, tung ghi cả hai vạch `white`. Ban đêm, đèn đường vàng làm vạch trắng ngả vàng. Đề xuất CR: thêm quy tắc chọn màu vạch ban đêm (so với vạch ở vùng sáng trắng) hoặc `other` khi không chắc.
