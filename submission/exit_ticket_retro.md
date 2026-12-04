@@ -6,7 +6,7 @@ Nếu Coach thu trong repo, sao chép mẫu vào `submission/exit_ticket_retro.m
 
 ### Sy Tung
 
-1. Chỉ số thay đổi cần theo dõi rõ nhất là α của `lane.color`: v0 = **0,162** (CI 95% [0,023; 0,261]); số α v1 chưa có trong các tệp hiện có nên chưa thể ghi mức thay đổi thực tế. CR-01 đặt mục tiêu α v1 ≥ 0,800.
+1. Chỉ số thay đổi cần theo dõi rõ nhất là α của `lane.color`: v0 = **0,162** (CI 95% [0,023; 0,261]) → v1 = **1,000** (CI 95% [1,000; 1,000]), vượt mục tiêu ≥ 0,800 của CR-01 sau khi cả ba annotator ghi L1 `yellow` theo R-LANE-1.
 2. Ca khó nhất là **CR-02, `clip_084` f9** (ảnh `f010`): ô số đếm ngược riêng 20×16 px nằm sát cụm đèn tín hiệu, dễ làm khung `traffic_light` ôm lẫn ô số. Quy tắc v1 yêu cầu chỉ ôm cụm bóng và không gán ô số thành track riêng.
 3. **Chưa xác định được quyết định Release / Hold / Rework.** Trong workspace hiện tại chưa có `qc2_sheet.csv` đã điền hoặc `gold_report.md` để đối chiếu cỡ mẫu và số liệu QC; cần bổ sung các số liệu đó trước khi chốt.
 
