@@ -1,0 +1,12 @@
+label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
+C-354-01,clip_354,0,0,traffic_light,,,,no,C kiểm: đỏ đúng; khung ôm sát
+C-354-02,clip_354,14,0,traffic_light,,,,no,C kiểm: đỏ giữ nguyên; không flicker
+C-354-03,clip_354,28,0,traffic_light,,,,no,C kiểm: đỏ; khung bám đèn
+C-354-04,clip_354,14,1,traffic_light,,,,no,C kiểm: đỏ đúng
+C-354-05,clip_354,0,2,traffic_sign,,,,no,C kiểm: biển cấm; group prohibitory đúng
+C-354-06,clip_354,28,3,traffic_sign,,,,no,C kiểm: biển cấm đỗ (gạch chéo đỏ); group prohibitory đúng
+C-354-07,clip_354,14,4,road_curb,,,,no,C kiểm: mép dải phân cách bên trái; polyline bám mép
+C-406-01,clip_406,0,0,traffic_sign,,,,no,C kiểm: biển chỉ dẫn; group information đúng
+C-406-02,clip_406,7,1,traffic_sign,,,,no,C kiểm: biển chỉ dẫn; group information đúng
+C-406-03,clip_406,14,2,road_curb,QCV-24,chính,R-TRK-4,no,Mép vỉa hè phải đã thấy rõ từ f005-f014 nhưng track bắt đầu muộn ở f015
+C-406-04,clip_406,28,2,road_curb,,,,no,C kiểm: polyline bám mép vỉa hè

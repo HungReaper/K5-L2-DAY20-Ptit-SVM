@@ -296,7 +296,7 @@
       <attribute name="type">vehicle</attribute>
     </box>
     <box frame="10" outside="0" occluded="0" keyframe="1" z_order="0" xtl="1231.90" ytl="179.19" xbr="1255.99" ybr="225.19">
-      <attribute name="color">off</attribute>
+      <attribute name="color">red</attribute>
       <attribute name="type">vehicle</attribute>
     </box>
     <box frame="11" outside="0" occluded="0" keyframe="1" z_order="0" xtl="1262.85" ytl="164.95" xbr="1280.00" ybr="210.95">
