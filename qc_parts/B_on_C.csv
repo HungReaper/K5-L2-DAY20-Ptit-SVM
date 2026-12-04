@@ -1,0 +1,22 @@
+label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
+B-052-01,clip_052,0,0,road_curb,,,,no,B kiểm: mép vỉa hè trái bị xe vàng che; occluded=1 đúng; đoạn gần camera bám mép
+B-052-02,clip_052,14,0,road_curb,,,,no,B kiểm: vẫn bị xe che; occluded đúng; giữ một ID
+B-052-03,clip_052,27,0,road_curb,,,,no,B kiểm: đoạn gần bám ranh vỉa hè - mặt đường; phần sau xe là phần kéo dài thẳng của mép; occluded đúng
+B-052-04,clip_052,19,1,traffic_light,,,,no,B kiểm: đèn xanh đúng; khung 11x25 ôm sát hộp đèn
+B-052-05,clip_052,27,1,traffic_light,,,,no,B kiểm: xanh giữ nguyên; khung ôm hộp đèn
+B-052-06,clip_052,23,2,traffic_sign,,,,no,B kiểm: biển cấm dừng đỗ (tròn nền xanh viền đỏ) → prohibitory đúng; khung 13x16 ôm phần thấy
+B-052-07,clip_052,27,2,traffic_sign,,,,no,B kiểm: prohibitory đúng; khung 18x18 ôm sát
+B-084-01,clip_084,0,0,traffic_sign,,,,no,B kiểm: biển hạn chế chiều cao (tròn viền đỏ) → prohibitory đúng; khung ôm sát
+B-084-02,clip_084,14,1,traffic_sign,QC1-09,chính,R-SIGN-1,no,Sai group: biển chữ nhật nền xanh chỉ làn BRT là biển chỉ dẫn → information; Tùng ghi mandatory (mandatory là biển tròn nền xanh). Lỗi trên cả track f0–f27
+B-084-03,clip_084,0,2,traffic_light,,,,no,B kiểm: đèn đỏ đúng; khung ôm hộp đèn
+B-084-04,clip_084,15,2,traffic_light,,,,no,B kiểm: đỏ đúng; khung 24x50 ôm hộp đèn
+B-084-05,clip_084,9,3,traffic_light,,,,no,B kiểm: đỏ đúng; khung chỉ ôm cụm 3 bóng; không ôm ô đếm ngược → đạt R-LIGHT-2
+B-084-06,clip_084,10,3,traffic_light,,,,no,B kiểm: ở f10 cả 3 bóng tối (nhấp nháy của camera); giữ red vì không phải đổi màu thật ≥ 3 frame → đúng R-LIGHT-1; 0 flicker
+B-084-07,clip_084,14,4,traffic_light,,,,no,B kiểm: xanh đúng; khung 26x20 ôm 2 bóng sáng
+B-084-08,clip_084,27,5,traffic_light,,,,no,B kiểm: xanh đúng; khung 38x23 ôm cụm đèn
+B-084-09,clip_084,3,6,lane,,,,no,B kiểm: ứng viên QCV-23 (nhảy 11.7 px f2→f3) là chuyển động thật: vạch đang ngắn lại khi ra khỏi khung; polyline f3 dài ~98 px vẫn bám vạch → không ghi lỗi
+B-084-10,clip_084,2,7,lane,,,,no,B kiểm: polyline bám vạch đứt R1
+B-084-11,clip_084,10,8,traffic_sign,,,,no,B kiểm: biển cấm đi ngược chiều → prohibitory đúng; khung ôm sát
+B-084-12,clip_084,10,9,traffic_sign,,,,no,B kiểm: biển tròn nền xanh mũi tên chéo → mandatory đúng; khung ôm sát
+B-084-13,clip_084,20,10,traffic_sign,,,,no,B kiểm: biển cấm đi ngược chiều → prohibitory đúng
+B-084-14,clip_084,27,11,traffic_sign,,,,no,B kiểm: biển tròn nền xanh mũi tên → mandatory đúng; khung ôm sát
