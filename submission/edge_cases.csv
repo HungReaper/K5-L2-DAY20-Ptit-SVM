@@ -1,8 +1,8 @@
 ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status
-EC1,clip_086,f0–f27,"Vạch L1 liền ban đêm; f3 mờ, ngả xám; f14 và f24 thấy rõ màu vàng; tung ghi white","color=yellow cho cả track, đọc màu ở frame vạch được chiếu sáng rõ nhất",B,R-LANE-1,CR-01,B: chờ gửi CR
+EC1,clip_086,f0–f27,"Vạch L1 liền ban đêm; f3 mờ, ngả xám; f14 và f24 thấy rõ màu vàng; tung ghi white","color=yellow cho cả track, đọc màu ở frame vạch được chiếu sáng rõ nhất",B,R-LANE-1,CR-01,"B: CR-01 đã duyệt, áp vào v1"
 EC2,clip_086,f0–f27,"Biển cấm, khung dung vẽ ở f0 là 12×12 px, đạt ngưỡng; dung gán f0–f27, tung chỉ f26–f27, khaihung bỏ sót","Gán từ f0 đến f27, group=prohibitory",A,R-TRK-4,,"A: lỗi người gán, không đổi quy tắc"
 EC3,clip_086,f4–f15,Xe tải che phần bên phải mép vỉa hè; đoạn bên trái còn thấy ≥ 50 px ở mọi frame; dung kết thúc track ở f4,"Giữ một ID suốt clip, bật occluded ở f4–f15, vẽ phần còn thấy",A,R-TRK-3,,"A: lỗi người gán, không đổi quy tắc"
 EC4,clip_086,f0–f7,"Vạch L1 thấy ≥ 50 px ngay từ f0 (bị xe trắng và xe máy che một phần); dung bắt đầu track ở f7, trễ 7 frame",Bắt đầu L1 ở f0,A,R-TRK-4,,"A: lỗi người gán, không đổi quy tắc"
-EC5,clip_084,f9 (ảnh f010),"Đèn đếm ngược màu đỏ, vùng sáng 20×16 px, hộp riêng bên trái cụm đèn 3 bóng",Không gán riêng; khung traffic_light chỉ ôm cụm đèn 3 bóng,B,R-LIGHT-2,CR-02,B: chờ gửi CR
-EC6,clip_086,f0–f27,Bảng tên cơ quan nền xanh có quốc huy; dung gán traffic_sign group=information,Không gán; traffic_sign chỉ dành cho biển báo hiệu đường bộ,B,R-SIGN-1,CR-03,B: chờ gửi CR
-EC7,clip_086,f18–f27,"Vạch đứt R1 thấy đến f21; f22–f27 không thấy đoạn vạch nào, một phần bị xe máy che; dung kết thúc f18, khaihung và tung kéo đến f27","Kéo R1 đến f27, bật occluded f22–f27 (xe máy che); không kết thúc ở f21",B,R-LANE-2,CR-04,B: chờ gửi CR
+EC5,clip_084,f9 (ảnh f010),"Đèn đếm ngược màu đỏ, vùng sáng 20×16 px, hộp riêng bên trái cụm đèn 3 bóng",Không gán riêng; khung traffic_light chỉ ôm cụm đèn 3 bóng,B,R-LIGHT-2,CR-02,"B: CR-02 đã duyệt, áp vào v1"
+EC6,clip_086,f0–f27,Bảng tên cơ quan nền xanh có quốc huy; dung gán traffic_sign group=information,Không gán; traffic_sign chỉ dành cho biển báo hiệu đường bộ,B,R-SIGN-1,CR-03,"B: CR-03 đã duyệt, áp vào v1"
+EC7,clip_086,f18–f27,"Vạch đứt R1 thấy đến f21; f22–f27 không thấy đoạn vạch nào, một phần bị xe máy che; dung kết thúc f18, khaihung và tung kéo đến f27","Kéo R1 đến f27, bật occluded f22–f27 (xe máy che); không kết thúc ở f21",B,R-LANE-2,CR-04,"B: CR-04 đã duyệt, áp vào v1"
