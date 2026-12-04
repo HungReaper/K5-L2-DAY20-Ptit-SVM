@@ -10,6 +10,12 @@ Nếu Coach thu trong repo, sao chép mẫu vào `submission/exit_ticket_retro.m
 2. Ca khó nhất là **CR-02, `clip_084` f9** (ảnh `f010`): ô số đếm ngược riêng 20×16 px nằm sát cụm đèn tín hiệu, dễ làm khung `traffic_light` ôm lẫn ô số. Quy tắc v1 yêu cầu chỉ ôm cụm bóng và không gán ô số thành track riêng.
 3. **Chưa xác định được quyết định Release / Hold / Rework.** Trong workspace hiện tại chưa có `qc2_sheet.csv` đã điền hoặc `gold_report.md` để đối chiếu cỡ mẫu và số liệu QC; cần bổ sung các số liệu đó trước khi chốt.
 
+### NKHung151
+
+1. Chỉ số thay đổi rõ nhất là **F1 traffic_sign** trên overlap `clip_086`: cặp dung↔khaihung từ **0,00** (v0, 56 FN) lên **1,00** (v1, 28 TP), và cả 3 cặp đều đạt 1,00 ở v1. Kéo theo F1 micro dung↔khaihung tăng từ **0,49** lên **0,90**. Ngược lại, α `lane.color` chỉ tăng từ **0,162** lên **0,254**, vẫn < 0,667 nên chưa dùng được.
+2. Ca khó nhất với tôi là **EC2 (R-TRK-4), `clip_086` f0**: biển cấm tròn ban đêm chỉ khoảng 12×12 px, sát ngưỡng 10×10 px, nên ở v0 tôi bỏ sót cả track (F1 0,00). Ở v1 tôi gán track f0–f27, khung 11×11 px ở f0, bật occluded ở đoạn bị che từ f18.
+3. *(Chờ `qc2_sheet.csv` và `gold_report.md`.)* Phần QC của tôi: 21 nhãn trên `clip_052` và `clip_084` của C, 1 lỗi chính (QC1-09, sai group biển BRT ở `clip_084` #1).
+
 ## Retro nhóm (3 điểm)
 
 Nhóm trưởng tổng hợp một lần.
