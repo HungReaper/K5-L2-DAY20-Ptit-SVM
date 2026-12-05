@@ -21,7 +21,5 @@ venv/
 Thumbs.db
 .env
 
-# frames_200: chỉ commit ảnh đã làm mờ + script; không commit video tải về, frame gốc, model
-frames_200/yt_tmp/
-frames_200/frames_raw_CHUA_LAM_MO/
-frames_200/models/
+# frames_200: chỉ giữ ở máy, không đưa lên GitHub public (frame cắt từ video YouTube, làm mờ tự động có thể sót mặt/biển số)
+frames_200/
