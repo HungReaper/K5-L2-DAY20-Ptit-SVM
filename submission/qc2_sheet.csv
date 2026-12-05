@@ -1,0 +1,47 @@
+label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
+B-052-01,clip_052,0,0,road_curb,,,,no,B kiểm: mép vỉa hè trái bị xe vàng che; occluded=1 đúng; đoạn gần camera bám mép
+B-052-02,clip_052,14,0,road_curb,,,,no,B kiểm: vẫn bị xe che; occluded đúng; giữ một ID
+B-052-03,clip_052,27,0,road_curb,,,,no,B kiểm: đoạn gần bám ranh vỉa hè - mặt đường; phần sau xe là phần kéo dài thẳng của mép; occluded đúng
+B-052-04,clip_052,19,1,traffic_light,,,,no,B kiểm: đèn xanh đúng; khung 11x25 ôm sát hộp đèn
+B-052-05,clip_052,27,1,traffic_light,,,,no,B kiểm: xanh giữ nguyên; khung ôm hộp đèn
+B-052-06,clip_052,23,2,traffic_sign,,,,no,B kiểm: biển cấm dừng đỗ (tròn nền xanh viền đỏ) → prohibitory đúng; khung 13x16 ôm phần thấy
+B-052-07,clip_052,27,2,traffic_sign,,,,no,B kiểm: prohibitory đúng; khung 18x18 ôm sát
+B-084-01,clip_084,0,0,traffic_sign,,,,no,B kiểm: biển hạn chế chiều cao (tròn viền đỏ) → prohibitory đúng; khung ôm sát
+B-084-02,clip_084,14,1,traffic_sign,QC1-09,chính,R-SIGN-1,no,Sai group: biển chữ nhật nền xanh chỉ làn BRT là biển chỉ dẫn → information; Tùng ghi mandatory (mandatory là biển tròn nền xanh). Lỗi trên cả track f0–f27
+B-084-03,clip_084,0,2,traffic_light,,,,no,B kiểm: đèn đỏ đúng; khung ôm hộp đèn
+B-084-04,clip_084,15,2,traffic_light,,,,no,B kiểm: đỏ đúng; khung 24x50 ôm hộp đèn
+B-084-05,clip_084,9,3,traffic_light,,,,no,B kiểm: đỏ đúng; khung chỉ ôm cụm 3 bóng; không ôm ô đếm ngược → đạt R-LIGHT-2
+B-084-06,clip_084,10,3,traffic_light,,,,no,B kiểm: ở f10 cả 3 bóng tối (nhấp nháy của camera); giữ red vì không phải đổi màu thật ≥ 3 frame → đúng R-LIGHT-1; 0 flicker
+B-084-07,clip_084,14,4,traffic_light,,,,no,B kiểm: xanh đúng; khung 26x20 ôm 2 bóng sáng
+B-084-08,clip_084,27,5,traffic_light,,,,no,B kiểm: xanh đúng; khung 38x23 ôm cụm đèn
+B-084-09,clip_084,3,6,lane,,,,no,B kiểm: ứng viên QCV-23 (nhảy 11.7 px f2→f3) là chuyển động thật: vạch đang ngắn lại khi ra khỏi khung; polyline f3 dài ~98 px vẫn bám vạch → không ghi lỗi
+B-084-10,clip_084,2,7,lane,,,,no,B kiểm: polyline bám vạch đứt R1
+B-084-11,clip_084,10,8,traffic_sign,,,,no,B kiểm: biển cấm đi ngược chiều → prohibitory đúng; khung ôm sát
+B-084-12,clip_084,10,9,traffic_sign,,,,no,B kiểm: biển tròn nền xanh mũi tên chéo → mandatory đúng; khung ôm sát
+B-084-13,clip_084,20,10,traffic_sign,,,,no,B kiểm: biển cấm đi ngược chiều → prohibitory đúng
+B-084-14,clip_084,27,11,traffic_sign,,,,no,B kiểm: biển tròn nền xanh mũi tên → mandatory đúng; khung ôm sát
+C-354-01,clip_354,0,0,traffic_light,,,,no,C kiểm: đỏ đúng; khung ôm sát
+C-354-02,clip_354,14,0,traffic_light,,,,no,C kiểm: đỏ giữ nguyên; không flicker
+C-354-03,clip_354,28,0,traffic_light,,,,no,C kiểm: đỏ; khung bám đèn
+C-354-04,clip_354,14,1,traffic_light,,,,no,C kiểm: đỏ đúng
+C-354-05,clip_354,0,2,traffic_sign,,,,no,C kiểm: biển cấm; group prohibitory đúng
+C-354-06,clip_354,28,3,traffic_sign,,,,no,C kiểm: biển cấm đỗ (gạch chéo đỏ); group prohibitory đúng
+C-354-07,clip_354,14,4,road_curb,,,,no,C kiểm: mép dải phân cách bên trái; polyline bám mép
+C-406-01,clip_406,0,0,traffic_sign,,,,no,C kiểm: biển chỉ dẫn; group information đúng
+C-406-02,clip_406,7,1,traffic_sign,,,,no,C kiểm: biển chỉ dẫn; group information đúng
+C-406-03,clip_406,14,2,road_curb,QCV-24,chính,R-TRK-4,no,Mép vỉa hè phải đã thấy rõ từ f005-f014 nhưng track bắt đầu muộn ở f015
+C-406-04,clip_406,28,2,road_curb,,,,no,C kiểm: polyline bám mép vỉa hè
+H-086-01,clip_086,0,0,lane,,,,no,Kiểm trên frames_200 f001 (trợ lý AI dựng ảnh chồng nhãn; Duc Hung xác nhận): L1 bắt đầu f0 đúng EC4/R-TRK-4; color=yellow đúng R-LANE-1; occluded đúng (xe máy xanh che giữa vạch)
+H-086-02,clip_086,13,0,lane,,,,no,Kiểm f014: polyline bám vạch vàng; lệch ngang ~8 px ≈ 4 px vuông góc; occluded đúng (đầu xa vạch bị người đi xe máy che)
+H-086-03,clip_086,27,0,lane,,,,no,Kiểm f028: polyline bám vạch vàng; lệch ngang ~10 px ≈ 5 px vuông góc; yellow/solid giữ nguyên cả track (R-LANE-1)
+H-086-04,clip_086,6,1,lane,,,,no,Kiểm f007: đoạn vạch đứt gần như hết trong khung (khoảng hở f7–f11); giữ track đúng R-LANE-2; dashed/white đúng
+H-086-05,clip_086,9,1,lane,,,,no,Kiểm f010: không thấy đoạn vạch ≥ 50 px; giữ track trong khoảng hở 5 frame ≤ 10 đúng R-LANE-2
+H-086-06,clip_086,17,1,lane,,,,no,Kiểm f018: polyline bám đoạn vạch đứt; đầu xa bị người đi xe máy che → occluded đúng (EC9 · R-LANE-2)
+H-086-07,clip_086,27,1,lane,,,,no,Kiểm f028: vạch bị xe máy che; giữ track đến f27 với occluded đúng EC7 · R-LANE-2 (6 frame ≤ 10)
+H-086-08,clip_086,0,2,road_curb,,,,no,Kiểm f001 (phóng to 2×): polyline bám mép vỉa hè phải từ x 795 đến 1279; một ID f0–f27
+H-086-09,clip_086,3,2,road_curb,,,,no,Kiểm f004: xe ba gác bắt đầu che phần phải; occluded đúng EC8 · R-TRK-3; polyline bám phần mép còn thấy
+H-086-10,clip_086,15,2,road_curb,,,,no,Kiểm f016 (phóng to 2×): mép bị xe ba gác che; polyline đi đúng hướng mép thấy được bên phải xe; occluded đúng R-TRK-3
+H-086-11,clip_086,27,2,road_curb,,,,no,trợ lý phóng to 4× f028: đầu phải polyline (x 1135–1200) có vẻ thấp hơn mép vỉa hè ~13–20 px (polyline y≈579–593; mép thấy ở y≈566–575); đoạn trái bám mép. Duc Hung xem lại và chốt đạt
+H-086-12,clip_086,0,3,traffic_sign,,,,no,Kiểm f001 (phóng to 6×): biển tròn nền xanh viền đỏ (cấm dừng đỗ) → prohibitory đúng; khung 11×11 px ôm sát; đạt ngưỡng R-TRK-4 (EC2)
+H-086-13,clip_086,18,3,traffic_sign,,,,no,Kiểm f019: biển bị cành cây/vật phía trước che một phần → occluded đúng; khung ôm cả phần bị che
+H-086-14,clip_086,27,3,traffic_sign,,,,no,Kiểm f028: khung 17×18 px ôm sát; biển phụ xanh dưới biển chỉ ~17×8 px < 10 px chiều cao nên không gán đúng R-TRK-4; không có track bảng tên cơ quan (R-SIGN-1)

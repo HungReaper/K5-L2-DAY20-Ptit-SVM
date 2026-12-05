@@ -4,6 +4,12 @@ Nếu Coach thu trong repo, sao chép mẫu vào `submission/exit_ticket_retro.m
 
 ## Tự chấm (7 điểm)
 
+### Duc Hung (nhóm trưởng · QA)
+
+1. Chỉ số thay đổi rõ nhất là **F1 micro dung↔tung** trên overlap `clip_086`: **0,47** (v0) → **1,00** (v1). Phần lớn mức tăng đến từ traffic_sign: F1 cặp này từ **0,07** (2 TP, 54 FN) lên **1,00** sau CR-03 (R-SIGN-1). So với team-gold, cả 3 bản v1 độc lập đều đạt F1 **1,00**, tức **15,0/15**.
+2. Ca khó nhất khi phân xử team-gold là **EC8 (R-TRK-3), `clip_086` f3–f27**: mép vỉa hè phải bị xe ba gác rồi xe máy che một phần trong 25 frame. Ở v1, ba người bật `occluded` ở ba đoạn khác nhau: dung f5–f13, khaihung f3–f27, tung không bật. Team-gold chốt một ID f0–f27 và `occluded` f3–f27. Lý do: phần còn thấy luôn ≥ 50 px nên chưa lần nào dưới ngưỡng R-TRK-4, và giới hạn 5 frame của R-TRK-2 không áp dụng vì không có frame nào bị che kín.
+3. **⏸ Hold.** Mẫu QC có 46 nhãn trên 5/7 clip, dưới mức 60, và `clip_004`, `clip_011` chưa có mẫu, nên `gold_compare` ra "Kiểm thêm" và chưa đủ căn cứ Release. Mẫu có 0 lỗi nặng và 2 lỗi chính (QC1-09 `clip_084` #1, QCV-24 `clip_406` #2), tức 2/46 = 4,3% ≤ 5%, nên chưa đến mức Rework. Nhóm giữ bộ nhãn lại đến khi kiểm thêm ≥ 14 nhãn trên hai clip còn thiếu.
+
 ### Sy Tung
 
 1. Chỉ số thay đổi cần theo dõi rõ nhất là α của `lane.color`: v0 = **0,162** (CI 95% [0,023; 0,261]) → v1 = **1,000** (CI 95% [1,000; 1,000]), vượt mục tiêu ≥ 0,800 của CR-01 sau khi cả ba annotator ghi L1 `yellow` theo R-LANE-1.
@@ -26,6 +32,8 @@ Nếu Coach thu trong repo, sao chép mẫu vào `submission/exit_ticket_retro.m
 
 Nhóm trưởng tổng hợp một lần.
 
-1. Bước nào trong quy trình nhóm muốn giữ lại? Vì sao?
-2. Bước nào khiến nhóm mất thời gian hoặc bất đồng nhiều nhất? Nêu một tình huống cụ thể.
-3. Lần sau nhóm sẽ đổi việc gì và ai sẽ phụ trách?
+1. **Giữ lại: triage A/B/C rồi mới gửi CR kèm số liệu.** 9 ca khó được chia thành 5 ca A (lỗi người gán, không đổi quy tắc) và 4 ca B (quy tắc mơ hồ). Chỉ 4 ca B thành CR, và **4/4 CR được duyệt**. Nhờ vậy guideline v1 chỉ thêm hoặc sửa 7 dòng changelog. F1 micro ở cả 3 cặp lên **1,00**, α lane.color lên **1,000** (v0: 0,162).
+2. **Mất thời gian nhất: màu vạch L1 ban đêm (lane.color, R-LANE-1).** Ở v0, tung để L1 đủ 4 giá trị mặc định của CVAT (L1/solid/white/single) ở 28/28 frame, kéo α xuống **0,162**. Sau CR-01, bản v1 độc lập vẫn chỉ đạt α **0,254**, vì L1 của dung lại để mặc định ở 28/28 frame. Nhóm phải sửa lại và chạy IAA thêm một lần.
+3. **Lần sau đổi hai việc:**
+   - **Duc Hung + Tri Dung** đối chiếu danh sách clip và số frame của mọi task CVAT với `session.md` trước khi bắt đầu gán. Lần này 4/6 dải frame riêng nằm ngoài bảng phân clip, và mọi XML chỉ có 28–29/50 frame.
+   - **Sy Tung** thêm bước kiểm "track lane trùng đủ 4 giá trị mặc định" trước khi export, để lỗi giá trị mặc định bị bắt trước vòng IAA.

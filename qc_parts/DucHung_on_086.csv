@@ -1,0 +1,15 @@
+label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
+H-086-01,clip_086,0,0,lane,,,,no,Kiểm trên frames_200 f001 (trợ lý AI dựng ảnh chồng nhãn; Duc Hung xác nhận): L1 bắt đầu f0 đúng EC4/R-TRK-4; color=yellow đúng R-LANE-1; occluded đúng (xe máy xanh che giữa vạch)
+H-086-02,clip_086,13,0,lane,,,,no,Kiểm f014: polyline bám vạch vàng; lệch ngang ~8 px ≈ 4 px vuông góc; occluded đúng (đầu xa vạch bị người đi xe máy che)
+H-086-03,clip_086,27,0,lane,,,,no,Kiểm f028: polyline bám vạch vàng; lệch ngang ~10 px ≈ 5 px vuông góc; yellow/solid giữ nguyên cả track (R-LANE-1)
+H-086-04,clip_086,6,1,lane,,,,no,Kiểm f007: đoạn vạch đứt gần như hết trong khung (khoảng hở f7–f11); giữ track đúng R-LANE-2; dashed/white đúng
+H-086-05,clip_086,9,1,lane,,,,no,Kiểm f010: không thấy đoạn vạch ≥ 50 px; giữ track trong khoảng hở 5 frame ≤ 10 đúng R-LANE-2
+H-086-06,clip_086,17,1,lane,,,,no,Kiểm f018: polyline bám đoạn vạch đứt; đầu xa bị người đi xe máy che → occluded đúng (EC9 · R-LANE-2)
+H-086-07,clip_086,27,1,lane,,,,no,Kiểm f028: vạch bị xe máy che; giữ track đến f27 với occluded đúng EC7 · R-LANE-2 (6 frame ≤ 10)
+H-086-08,clip_086,0,2,road_curb,,,,no,Kiểm f001 (phóng to 2×): polyline bám mép vỉa hè phải từ x 795 đến 1279; một ID f0–f27
+H-086-09,clip_086,3,2,road_curb,,,,no,Kiểm f004: xe ba gác bắt đầu che phần phải; occluded đúng EC8 · R-TRK-3; polyline bám phần mép còn thấy
+H-086-10,clip_086,15,2,road_curb,,,,no,Kiểm f016 (phóng to 2×): mép bị xe ba gác che; polyline đi đúng hướng mép thấy được bên phải xe; occluded đúng R-TRK-3
+H-086-11,clip_086,27,2,road_curb,,,,no,trợ lý phóng to 4× f028: đầu phải polyline (x 1135–1200) có vẻ thấp hơn mép vỉa hè ~13–20 px (polyline y≈579–593; mép thấy ở y≈566–575); đoạn trái bám mép. Duc Hung xem lại và chốt đạt
+H-086-12,clip_086,0,3,traffic_sign,,,,no,Kiểm f001 (phóng to 6×): biển tròn nền xanh viền đỏ (cấm dừng đỗ) → prohibitory đúng; khung 11×11 px ôm sát; đạt ngưỡng R-TRK-4 (EC2)
+H-086-13,clip_086,18,3,traffic_sign,,,,no,Kiểm f019: biển bị cành cây/vật phía trước che một phần → occluded đúng; khung ôm cả phần bị che
+H-086-14,clip_086,27,3,traffic_sign,,,,no,Kiểm f028: khung 17×18 px ôm sát; biển phụ xanh dưới biển chỉ ~17×8 px < 10 px chiều cao nên không gán đúng R-TRK-4; không có track bảng tên cơ quan (R-SIGN-1)
